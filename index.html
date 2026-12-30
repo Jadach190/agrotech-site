@@ -2,7 +2,7 @@
 <html lang="pt-BR" data-type="service" data-radius="soft" data-buttons="block" data-motion>
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <title>Agrotech: crédito rural em Presidente Tancredo Neves, Bahia</title>
 <meta name="description" content="Correspondente bancário do agronegócio desde 2012. Crédito rural, carta de crédito, consignado e abertura de conta em 14 municípios da Bahia. Peça sua simulação pelo WhatsApp.">
 <meta property="og:type" content="website">
@@ -22,7 +22,7 @@
 <meta name="page-type" content="service">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600&family=Rethink+Sans:wght@400..600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/system.css">
 <link rel="stylesheet" href="assets/ui/cards.css">
 <link rel="stylesheet" href="assets/motion/motion.css">
@@ -34,12 +34,12 @@
   --p-accent: #566f12; --p-accent-ink: #f6f8ee; --p-action: #284030; --p-action-ink: #f6f8ee;
   --p-inv-bg: #15291c; --p-inv-surface: #223528; --p-inv-ink: #f6f8ee; --p-inv-muted: #99a397;
   --p-inv-accent: #b9d043; --p-inv-accent-ink: #15291c; --p-inv-action: #f6f8ee; --p-inv-action-ink: #15291c;
-  --font-display: "Zilla Slab", Georgia, serif;
-  --font-text: "Rethink Sans", system-ui, sans-serif;
-  --display-weight: 400;
-  --display-tracking: -0.018em;
-  --display-tracking-xl: -0.024em;
-  --ly-scale: .95;
+  --font-display: "Barlow", system-ui, sans-serif;
+  --font-text: "Barlow", system-ui, sans-serif;
+  --display-weight: 700;
+  --display-tracking: -0.012em;
+  --display-tracking-xl: -0.016em;
+  --ly-scale: 1;
 }
 </style>
 <link rel="stylesheet" href="site.css">
@@ -55,8 +55,8 @@
 </head>
 <body>
 <!-- type: service
-     deal: hero split, nav nav-split, close close-type, footer footer-columns, rhythm dark-band, buttons block, mark: logo da empresa
-     paleta: start.mjs brand com as cores do logo; pairing zilla (o slab conversa com o logo pesado; a serifa fina sorteada primeiro brigava com ele)
+     deal: hero com carrossel em faixa (pedido do cliente), nav nav-split, close close-type, footer footer-columns, rhythm dark-band, buttons block, mark: logo da empresa
+     paleta: start.mjs brand com as cores do logo; letra Barlow 700/400, trocada a pedido do cliente
      moments: word-highlight em #missao, picture-develops em #servicos -->
 
 <header class="nav nav--split">
@@ -80,21 +80,33 @@
 
 <main id="top">
 
-  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text grid hero__grid">
-      <div class="hero__text span-5">
-        <p class="hero__kicker">Correspondente bancário do agro desde 2012</p>
-        <h1 id="hero-h">Crédito rural para quem produz na Bahia</h1>
-        <p class="hero__lead">A equipe da Agrotech, em Presidente Tancredo Neves, monta o pedido com você e leva ao banco. O prazo chega a 10 anos, com até 3 anos de carência.</p>
+  <section class="hero hero--faixa" data-enter aria-labelledby="hero-h">
+    <div class="faixa" role="region" aria-roledescription="carrossel" aria-label="Áreas atendidas pela Agrotech">
+      <div class="faixa__trilho">
+        <figure class="faixa__slide" role="group" aria-roledescription="slide" aria-label="1 de 6"><picture><source media="(max-width: 639px)" srcset="fotos/topo-cacau-cel.webp" width="1080" height="605"><img src="fotos/topo-cacau.webp" width="1920" height="600" alt="Lavoura de cacau carregada de frutos vermelhos" fetchpriority="high" data-source="client" data-subject="lavoura de cacau"></picture><figcaption>Lavoura de cacau</figcaption></figure>
+        <figure class="faixa__slide" role="group" aria-roledescription="slide" aria-label="2 de 6"><picture><source media="(max-width: 639px)" srcset="fotos/topo-banana-cel.webp" width="1080" height="605"><img src="fotos/topo-banana.webp" width="1920" height="600" alt="Bananeiras numa encosta verde" loading="lazy" data-source="client" data-subject="lavoura de banana"></picture><figcaption>Lavoura de banana</figcaption></figure>
+        <figure class="faixa__slide" role="group" aria-roledescription="slide" aria-label="3 de 6"><picture><source media="(max-width: 639px)" srcset="fotos/topo-graviola-cel.webp" width="1080" height="605"><img src="fotos/topo-graviola.webp" width="1920" height="600" alt="Graviolas nos galhos da árvore" loading="lazy" data-source="client" data-subject="lavoura de graviola"></picture><figcaption>Lavoura de graviola</figcaption></figure>
+        <figure class="faixa__slide" role="group" aria-roledescription="slide" aria-label="4 de 6"><picture><source media="(max-width: 639px)" srcset="fotos/topo-gado-cel.webp" width="1080" height="605"><img src="fotos/topo-gado.webp" width="1920" height="600" alt="Rebanho de gado branco no curral" loading="lazy" data-source="client" data-subject="pecuária"></picture><figcaption>Pecuária</figcaption></figure>
+        <figure class="faixa__slide" role="group" aria-roledescription="slide" aria-label="5 de 6"><picture><source media="(max-width: 639px)" srcset="fotos/topo-maquina-cel.webp" width="1080" height="605"><img src="fotos/topo-maquina.webp" width="1920" height="600" alt="Plantadeira amarela e azul num galpão" loading="lazy" data-source="client" data-subject="implementos agrícolas"></picture><figcaption>Implementos agrícolas</figcaption></figure>
+        <figure class="faixa__slide" role="group" aria-roledescription="slide" aria-label="6 de 6"><picture><source media="(max-width: 639px)" srcset="fotos/topo-caminhao-cel.webp" width="1080" height="605"><img src="fotos/topo-caminhao.webp" width="1920" height="600" alt="Cabine de um caminhão vermelho novo" loading="lazy" data-source="client" data-subject="caminhões"></picture><figcaption>Caminhões</figcaption></figure>
+      </div>
+      <div class="wrap faixa__controles" hidden>
+        <button type="button" data-faixa="pausa" aria-label="Pausar"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-pausa" d="M7 5v10M13 5v10"/><path class="i-toca" d="M7 4.5v11l8.5-5.5z"/></svg></button>
+        <button type="button" data-faixa="-1" aria-label="Foto anterior"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4.5 6.5 10l5.5 5.5"/></svg></button>
+        <button type="button" data-faixa="1" aria-label="Próxima foto"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4.5 13.500 10 8 15.500"/></svg></button>
+      </div>
+    </div>
+    <div class="wrap"><div class="hero-text grid grid--top">
+      <h1 class="span-7" id="hero-h">Crédito rural para quem produz na Bahia</h1>
+      <div class="hero__lado span-5 start-8">
+        <p class="hero__lead">Correspondente bancário desde 2012, a equipe da Agrotech monta o pedido com você e leva ao banco.</p>
         <div class="btn-row"><a class="btn btn--primary" href="#simulacao">Pedir simulação</a><a class="btn btn--secondary" href="#linhas">Ver linhas de crédito</a></div>
       </div>
-      <div class="hero__media span-6 start-7">
-        <img src="fotos/hero-cacau.webp" srcset="fotos/hero-cacau-720.webp 720w, fotos/hero-cacau.webp 1120w" sizes="(max-width: 1023px) 100vw, 628px" width="1120" height="1275" alt="Pé de cacau carregado de frutos vermelhos e alaranjados numa lavoura" style="--ly-pos: 50% 42%" fetchpriority="high" data-source="client" data-subject="lavoura de cacau">
-        <div class="ly-float">
-          <div class="ly-float__row"><span>Juros do crédito rural</span></div>
-          <div class="ly-float__title">De 2% a 7% ao ano, conforme a linha e o enquadramento</div>
-        </div>
-      </div>
+      <dl class="fatos">
+        <div><dt>Juros ao ano, conforme a linha e o enquadramento</dt><dd>2% a 7%</dd></div>
+        <div><dt>Prazo do crédito rural</dt><dd>até 10 anos</dd></div>
+        <div><dt>Carência até a primeira parcela</dt><dd>até 3 anos</dd></div>
+      </dl>
     </div></div>
   </section>
 
@@ -314,13 +326,10 @@
   </div>
 </footer>
 
-<nav class="actionbar" aria-label="Ação rápida">
-  <a class="btn btn--primary" href="#simulacao">Pedir simulação</a>
-</nav>
-
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>
 <script type="module" src="site.js"></script>
+<script type="module" src="bot.js"></script>
 </body>
 </html>
